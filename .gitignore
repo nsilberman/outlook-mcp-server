@@ -61,3 +61,8 @@ htmlcov/
 
 # pyenv
 .python-version
+
+# Jeton d'authentification (ne pas committer)
+# Le motif couvre les variantes type auth_token.txt.DISABLED
+auth_token.txt*
+logs/
